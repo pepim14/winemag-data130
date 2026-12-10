@@ -40,3 +40,13 @@ Cifras calculadas antes de imputar faltantes y tratar outliers.
 
 - Tratar las filas duplicadas (cerca de 10.000 al ignorar el índice)
 - Decidir qué hacer con `region_2`, que tiene un 62 % de valores vacíos
+
+## Revisión con asistencia de IA
+
+En diciembre de 2026 revisé este proyecto con ayuda de Claude, un asistente virtual de inteligencia artificial de Anthropic. La revisión incluyó:
+
+- Corrección de la conversión del precio a número en las secciones de análisis
+- Prueba de las cuatro secciones de la app, sin errores de ejecución
+- Cálculo de las conclusiones y mejora de la documentación
+
+El proyecto original es de Francisco Molinari.
