@@ -238,6 +238,10 @@ def main():
             )
         )
     
+        # El precio llega como texto: convertirlo a número en las secciones que lo analizan
+        if opcion != "Inspección y corrección":
+            df['price'] = pd.to_numeric(df['price'], errors='coerce')
+
         # Mostrar según opción elegida
         if opcion == "Inspección y corrección":
             df=inspeccionYcorreccion(df)
